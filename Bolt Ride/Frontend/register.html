@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BoltRide | Register</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:"Poppins", sans-serif; }
+    body { background:#f1f5ff; display:flex; justify-content:center; align-items:center; height:100vh; }
+    .register-container { width:400px; background:#fff; padding:40px; border-radius:14px; box-shadow:0 8px 25px rgba(0,0,0,0.1); text-align:center; }
+    .register-container h2 { color:#012979; font-size:1.8rem; margin-bottom:15px; font-weight:700; }
+    .register-container p { color:#666; font-size:0.95rem; margin-bottom:25px; }
+    .input-field { width:100%; margin-bottom:18px; text-align:left; }
+    .input-field label { font-size:0.9rem; color:#444; font-weight:500; }
+    .input-field input { width:100%; padding:12px; border:1.5px solid #cfd4e0; border-radius:8px; margin-top:5px; font-size:0.95rem; transition:0.3s; }
+    .input-field input:focus { border-color:#0056ff; outline:none; box-shadow:0 0 5px rgba(0,86,255,0.2); }
+    .register-btn { width:100%; padding:12px; background:#0056ff; color:#fff; border:none; border-radius:8px; font-size:1rem; cursor:pointer; transition:0.3s; font-weight:600; }
+    .register-btn:hover { background:#003ecb; }
+    .login-text { margin-top:18px; font-size:0.9rem; color:#555; text-align:center; }
+    .login-text a { text-decoration:none; color:#0056ff; font-weight:600; }
+    .login-text a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <div class="register-container">
+    <h2>Create Your Account</h2>
+    <p>Sign up to start riding with BoltRide</p>
+    <form action="#" method="POST">
+      <div class="input-field">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required />
+      </div>
+      <div class="input-field">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required />
+      </div>
+      <div class="input-field">
+        <label>Password</label>
+        <input type="password" placeholder="Create a password" required />
+      </div>
+      <div class="input-field">
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm your password" required />
+      </div>
+      <button class="register-btn">Register</button>
+      <div class="login-text">
+        Already have an account? <a href="login.html">Login</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
